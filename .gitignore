@@ -1,0 +1,9 @@
+*.zip
+*.pdf
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Temporary build/log artifacts
+*.log
